@@ -1,0 +1,60 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.container{
+    width:500px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.quote-box{
+    min-height:120px;
+    margin-bottom:20px;
+}
+
+#quote{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+#author{
+    color:gray;
+    font-style:italic;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin:5px;
+    color:white;
+    font-size:16px;
+}
+
+#btn{
+    background:#667eea;
+}
+
+#deleteBtn{
+    background:#e53935;
+}
